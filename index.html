@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PhishSpot | Learn to Spot Suspicious Links</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">P</span> PhishSpot</a>
+    <nav><a href="#learn">Learn</a><a href="#quiz">Quiz</a><a href="#checker">Link checker</a><a href="#safety">Safety tips</a></nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow">CYBER AWARENESS PROJECT</div>
+      <h1>Pause. Check. <span>Then click.</span></h1>
+      <p>Phishing messages can look convincing. PhishSpot is a small learning tool that helps you practise spotting common warning signs before sharing personal information.</p>
+      <a class="primary-link" href="#checker">Try the link checker <span>→</span></a>
+      <div class="hero-note"><span class="dot"></span> Learning tool · Uses sample data · Does not open submitted links</div>
+    </section>
+
+    <section class="section" id="learn">
+      <div class="section-heading"><div><div class="eyebrow">01 / LEARN THE SIGNS</div><h2>Looks familiar doesn't mean it's real.</h2></div><p>Compare the examples below. Both are fictional and made only for awareness practice.</p></div>
+      <div class="compare-grid">
+        <article class="sample-card safe-card">
+          <div class="sample-top"><span class="status status-safe">Example A</span><span class="tiny-label">Fictional</span></div>
+          <div class="mock-logo">Northstar <small>Bank</small></div>
+          <h3>Sign in to your account</h3>
+          <p class="muted">A typical sign-in page should use the organisation's genuine domain and should not ask you to share an OTP with another person.</p>
+          <div class="fake-input">Email address</div><div class="fake-input">Password</div>
+          <div class="sample-foot">Example domain: <b>northstarbank.example</b></div>
+        </article>
+        <article class="sample-card risk-card">
+          <div class="sample-top"><span class="status status-risk">Example B</span><span class="tiny-label">Fictional</span></div>
+          <div class="mock-logo">Northstar <small>Bank</small></div>
+          <h3>Your account will be blocked!</h3>
+          <p class="muted">This example uses pressure and an unfamiliar address to make the visitor act quickly.</p>
+          <div class="fake-input">Enter your user ID</div><div class="fake-input">Enter password and OTP</div>
+          <button class="outline-btn" id="revealBtn" type="button">Reveal the warning signs</button>
+          <ul class="red-flags" id="redFlags" hidden>
+            <li>Unfamiliar web address instead of the bank's official domain.</li>
+            <li>Threatening language creates urgency.</li>
+            <li>Asking for an OTP is a serious warning sign.</li>
+          </ul>
+          <div class="sample-foot">Example domain: <b>northstar-verify.example</b></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section quiz-section" id="quiz">
+      <div class="section-heading"><div><div class="eyebrow">02 / QUICK PRACTICE</div><h2>Would you trust this message?</h2></div><p>Choose the answer that makes the most sense. Read the explanation after each question.</p></div>
+      <div class="quiz-card">
+        <div class="quiz-meta"><span id="questionCount">Question 1 of 8</span><span id="scoreLabel">Score: 0</span></div>
+        <div class="progress"><div id="progressFill"></div></div>
+        <h3 id="questionText"></h3>
+        <div id="answerButtons" class="answer-list"></div>
+        <div id="quizFeedback" class="feedback" aria-live="polite"></div>
+        <div class="quiz-actions"><button class="text-btn" id="nextQuestion" disabled>Next question →</button><button class="text-btn" id="restartQuiz">Restart</button></div>
+      </div>
+    </section>
+
+    <section class="section checker-section" id="checker">
+      <div class="section-heading"><div><div class="eyebrow">03 / TRY IT YOURSELF</div><h2>Check a suspicious URL</h2></div><p>Paste a web address to see which basic warning signs are present. Use sample URLs for practice.</p></div>
+      <div class="checker-card">
+        <label for="urlInput">Website address</label>
+        <div class="url-row"><input id="urlInput" type="text" placeholder="Example: http://account-verify.example/login"><button id="checkUrl" class="primary-btn">Analyse URL</button></div>
+        <p class="small-note">Your input is checked in this browser only. PhishSpot does not visit the website or send the URL to a server.</p>
+        <div id="urlResult" class="url-result" aria-live="polite"><div class="empty-state"><span>⌕</span><b>Your results will appear here</b><p>Try one of the examples below to see how the checks work.</p></div></div>
+        <div class="sample-links"><button class="sample-url" data-url="http://paypa1-secure-login.example/verify">Load suspicious example</button><button class="sample-url" data-url="https://www.wikipedia.org/">Load ordinary example</button></div>
+      </div>
+    </section>
+
+    <section class="section safety-section" id="safety">
+      <div class="section-heading"><div><div class="eyebrow">04 / STAY SAFER ONLINE</div><h2>A few habits make a difference.</h2></div><p>When a message feels urgent, take a moment to verify it through a separate trusted channel.</p></div>
+      <div class="tips-grid">
+        <article><span>01</span><h3>Check the full domain</h3><p>Look carefully for extra words, misspellings and unusual characters in the address.</p></article>
+        <article><span>02</span><h3>Don't share OTPs</h3><p>A genuine support person should not ask you to reveal your password, PIN or OTP.</p></article>
+        <article><span>03</span><h3>Don't rush</h3><p>Threats such as “account blocked now” are often used to make people act without checking.</p></article>
+        <article><span>04</span><h3>Verify separately</h3><p>Open the official app or type the known website address yourself instead of using an unexpected link.</p></article>
+      </div>
+      <div class="report-strip"><div><b>Think you've faced online financial fraud?</b><p>In India, report cybercrime through the official portal or call 1930 for financial cyber fraud.</p></div><a href="https://cybercrime.gov.in/" target="_blank" rel="noopener noreferrer">Official cybercrime portal ↗</a></div>
+    </section>
+  </main>
+  <footer><span>PhishSpot · Cyber awareness mini project</span><span>For learning only — not a security certification tool.</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
